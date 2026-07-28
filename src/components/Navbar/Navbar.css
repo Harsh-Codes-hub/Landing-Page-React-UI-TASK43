@@ -1,0 +1,45 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  /* background: linear-gradient(red 50%, pink 50%); */
+
+  padding-block: 1.5rem;
+}
+
+.navbar__logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.navbar__links {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.navbar__links a {
+  display: inline-block;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.navbar__links li.active__link {
+  border: 1px solid rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  padding: .2rem .5rem;
+}
+
+.navbar__cta button {
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+  font-weight: 300;
+  background-color: var(--color-midnight);
+  color: var(--color-frost);
+  padding: .5rem 1rem;
+  border-radius: 50px;
+
+  gap: 5px;
+}

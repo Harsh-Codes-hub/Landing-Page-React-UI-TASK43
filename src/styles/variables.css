@@ -1,0 +1,47 @@
+/* ==========================
+   Fonts
+========================== */
+
+@font-face {
+  font-family: "Urbanist";
+  src: url("../assets/fonts/Urbanist-VariableFont_wght.ttf") format("truetype");
+  font-style: normal;
+  font-weight: 100 900;
+}
+
+@font-face {
+  font-family: "Urbanist";
+  src: url("../assets/fonts/Urbanist-Italic-VariableFont_wght.ttf")
+    format("truetype");
+  font-style: italic;
+  font-weight: 100 900;
+}
+
+/* ==========================
+   Variables
+========================== */
+
+:root {
+  /* Fonts */
+  --font-primary: "Urbanist", sans-serif;
+
+  /* Colors */
+  --color-slate: #637186;
+  --color-frost: #f7fcff;
+  --color-white: #ffffff;
+  --color-midnight: #0d1a2d;
+  --color-sky: #2eb2ff;
+
+  /* Layout */
+  --container-width: 1200px;
+  --container-padding: 1rem;
+
+  /* Border Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 1rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+
+  /* Transition */
+  --transition: 300ms ease;
+}

@@ -1,0 +1,34 @@
+/* ==========================
+   Typography
+========================== */
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--color-frost);
+  color: var(--color-midnight);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+p {
+  color: var(--color-slate);
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background-color: var(--color-sky);
+  color: var(--color-white);
+}
