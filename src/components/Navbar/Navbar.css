@@ -3,8 +3,6 @@
   justify-content: space-between;
   align-items: center;
 
-  /* background: linear-gradient(red 50%, pink 50%); */
-
   padding-block: 1.5rem;
 }
 
@@ -27,8 +25,8 @@
 
 .navbar__links li.active__link {
   border: 1px solid rgba(0, 0, 0, 0.3);
-  border-radius: 20px;
-  padding: .2rem .5rem;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
 }
 
 .navbar__cta button {
@@ -37,7 +35,7 @@
   font-size: 1.1rem;
   font-weight: 300;
   background-color: var(--color-midnight);
-  color: var(--color-frost);
+  color: var(--color-white);
   padding: .5rem 1rem;
   border-radius: 50px;
 

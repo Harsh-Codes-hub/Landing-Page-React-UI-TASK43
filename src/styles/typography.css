@@ -4,7 +4,7 @@
 
 body {
   font-family: var(--font-primary);
-  background-color: var(--color-frost);
+  background-color: var(--color-white);
   color: var(--color-midnight);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
