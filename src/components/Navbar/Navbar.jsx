@@ -28,6 +28,11 @@ const Navbar = () => {
           Book now<i className="ri-arrow-right-up-long-line"></i>
         </button>
       </div>
+      <div className="navbar__burger">
+        <button type="button" className="navbar__burger-trigger">
+          <i className="ri-menu-3-line"></i>
+        </button>
+      </div>
     </nav>
   );
 };

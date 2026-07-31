@@ -31,17 +31,4 @@
   --color-white: #ffffff;
   --color-midnight: #0d1a2d;
   --color-sky: #2eb2ff;
-
-  /* Layout */
-  --container-width: 1440px;
-  --container-padding: 60px;
-
-  /* Border Radius */
-  --radius-sm: 0.5rem;
-  --radius-md: 1rem;
-  --radius-lg: 2rem;
-  --radius-xl: 3rem;
-
-  /* Transition */
-  --transition: 300ms ease;
 }

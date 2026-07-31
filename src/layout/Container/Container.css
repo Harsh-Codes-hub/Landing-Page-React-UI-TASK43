@@ -1,7 +1,6 @@
 .container {
   width: min(
-    calc(100% - (var(--container-padding) * 2)),
-    var(--container-width)
+    calc(100% - (1.2rem * 2)), 2000px
   );
 
   margin-inline: auto;
