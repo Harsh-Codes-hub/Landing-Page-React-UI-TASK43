@@ -7,9 +7,9 @@ const Hero = () => {
   return (
     <section className="hero">
       <div className="hero__content">
-        <h1>Unleash Your Inner Champion Today. All in One Place.</h1>
+        <h1>Unleash Your Inner Champion Today.<br />All in One Place.</h1>
         <p>
-          Join the ultimate tennis experience - where passion meets performance,
+          Join the ultimate tennis experience - where passion meets performance,<br />
           and every swing brings you closer to victory
         </p>
         <div className="hero__cta">
@@ -27,18 +27,27 @@ const Hero = () => {
         </div>
         <ul className="hero__socials">
           <li>
+            <a href="/" className="hero__icon-link">
+              <i className="ri-instagram-line"></i><i className="ri-arrow-right-up-long-line"></i>
+            </a>
             <a href="/">
               Instagram<i className="ri-arrow-right-up-long-line"></i>
             </a>
           </li>
           <li>
+            <a href="/" className="hero__icon-link">
+             <i className="ri-facebook-line"></i><i className="ri-arrow-right-up-long-line"></i>
+            </a>
             <a href="/">
               Facebook<i className="ri-arrow-right-up-long-line"></i>
             </a>
           </li>
           <li>
             <a href="/">
-              Tik Tok<i className="ri-arrow-right-up-long-line"></i>
+            Tik Tok<i className="ri-arrow-right-up-long-line"></i>
+            </a>
+            <a href="/" className="hero__icon-link">
+              <i className="ri-tiktok-line"></i><i className="ri-arrow-right-up-long-line"></i>
             </a>
           </li>
         </ul>

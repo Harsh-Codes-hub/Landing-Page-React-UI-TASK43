@@ -3,12 +3,12 @@
   flex-direction: column;
   justify-content: space-between;
 
-  min-height: calc(100vh - 100px);
+  min-height: calc(100dvh - 100px);
 
-  padding: clamp(1.5rem, 2vw, 2.5rem);
+  padding: clamp(1rem, 0.8rem + 0.2vw, 2.5rem);
 
   background:
-    linear-gradient(transparent 90%, rgba(0, 0, 0, 0.5)),
+    linear-gradient(rgba(150, 254, 245, 0.1) 90%, rgba(0, 0, 0, 0.3)),
     url("../../assets/images/hero.webp");
 
   background-position: center;
@@ -17,6 +17,11 @@
   border-radius: 25px;
 
   align-items: center;
+  /* background:
+    content-box linear-gradient(pink),
+    padding-box linear-gradient(red); */
+
+  overflow: hidden;
 }
 
 .hero__content {
@@ -25,21 +30,21 @@
   justify-content: center;
   align-items: center;
 
-  gap: 2rem;
+  gap: clamp(1rem, 1vw, 2rem);
 
-  margin-top: 200px;
+  margin-top: clamp(100px, 5vw, 200px);
 
   text-align: center;
 }
 
 .hero__content h1 {
-  max-width: 800px;
+  max-width: 1000px;
 
   color: var(--color-white);
 
-  font-size: clamp(2.75rem, 6vw, 3.5rem);
+  font-size: clamp(2rem, 0.5rem + 2vw, 3rem);
 
-  font-weight: 500;
+  font-weight: 700;
 
   text-transform: capitalize;
   line-height: 1.1;
@@ -48,10 +53,14 @@
 
 .hero__content p {
   font-size: 1.1rem;
+  font-size: 1.2rem;
+  font-size: clamp(1rem, 0.8rem + 0.2vw, 1.2rem);
 
-  max-width: 580px;
+  max-width: 800px;
 
   line-height: 1.5;
+
+  font-weight: 500;
 
   opacity: 0.8;
 
@@ -76,12 +85,12 @@
   background-color: var(--color-midnight);
   color: var(--color-white);
 
-  font-size: 1.1rem;
-  font-weight: 300;
+  font-size: clamp(1rem, 0.8rem + 0.2vw, 1.2rem);
+  font-weight: 500;
 
-  border-radius: 50px;
+  border-radius: 999px;
 
-  padding: 0.75rem 1.25rem;
+  padding: 0.75rem 1rem;
 }
 
 .hero__footer {
@@ -110,13 +119,18 @@
 
   border-radius: 50px;
 
-  background: linear-gradient(to right, hsla(0, 0%, 100%, 0.9) 0%, hsla(0, 0%, 100%, 0.6) 50%, hsla(0, 0%, 100%, 0.3) 90%);
+  background: linear-gradient(
+    to right,
+    hsla(0, 0%, 100%, 0.7) 45%,
+    hsla(0, 0%, 100%, 0.5) 65%,
+    hsla(0, 0%, 100%, 0.1) 90%
+  );
 
   backdrop-filter: blur(2px);
 }
 
 .profile-group img {
-  height: 40px;
+  width: 40px;
 
   aspect-ratio: 1/1;
 
@@ -128,6 +142,8 @@
   align-items: center;
 
   gap: 15px;
+
+  margin-left: auto;
 }
 
 .hero__socials a {
@@ -146,4 +162,24 @@
 
 .profile-group img:first-child {
   margin-left: 0;
+}
+
+.hero__socials a.hero__icon-link {
+  display: none;
+}
+
+@media (max-width: 720px) {
+
+  .hero__socials a {
+    display: none;
+  }
+
+  .hero__socials a.hero__icon-link {
+    display: initial;
+    font-size: 1.2rem;
+  }
+
+  .hero__collaborators {
+    display: none;
+  }
 }
