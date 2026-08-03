@@ -3,7 +3,7 @@
   flex-direction: column;
   justify-content: space-between;
 
-  min-height: calc(100dvh - 100px);
+  min-height: calc(100dvh - 80px);
 
   padding: clamp(1rem, 0.8rem + 0.2vw, 2.5rem);
 
@@ -17,9 +17,6 @@
   border-radius: 25px;
 
   align-items: center;
-  /* background:
-    content-box linear-gradient(pink),
-    padding-box linear-gradient(red); */
 
   overflow: hidden;
 }
